@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Planner Agent - Powered by MiMo V2.5</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: linear-gradient(135deg, rgb(52,152,219), rgb(12,112,179)); min-height: 100vh; color: white; }
+    .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; text-align: center; }
+    h1 { font-size: 2.5em; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+    .subtitle { font-size: 1.2em; opacity: 0.9; margin-bottom: 30px; }
+    .badge { display: inline-block; background: rgba(255,255,255,0.2); padding: 8px 20px; border-radius: 20px; font-size: 0.9em; margin-bottom: 30px; backdrop-filter: blur(10px); }
+    .agents { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 30px 0; }
+    .agent { background: rgba(255,255,255,0.15); padding: 20px; border-radius: 12px; font-size: 1.1em; backdrop-filter: blur(10px); transition: transform 0.2s; }
+    .agent:hover { transform: translateY(-3px); }
+    .icon { font-size: 1.5em; display: block; margin-bottom: 8px; }
+    .footer { margin-top: 40px; opacity: 0.7; font-size: 0.9em; }
+    .powered { margin-top: 20px; padding: 15px; background: rgba(255,255,255,0.1); border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🤖 Task Planner Agent</h1>
+    <p class="subtitle">任务规划智能体，利用MiMo V2.5进行项目管理与进度跟踪</p>
+    <div class="badge">Powered by MiMo V2.5 Omni</div>
+    <div class="agents">
+      <div class="agent"><span class="icon">🤖</span> 任务分解</div>
+      <div class="agent"><span class="icon">🤖</span> 优先级排序</div>
+      <div class="agent"><span class="icon">🤖</span> 进度跟踪</div>
+      <div class="agent"><span class="icon">🤖</span> 资源分配</div>
+    </div>
+    <div class="powered">
+      <strong>小米 MiMo V2.5</strong> — Vision + Language Multi-Agent Architecture
+    </div>
+    <div class="footer">
+      <p>Built with ❤️ using Xiaomi MiMo V2.5 Token Creator Incentive Program</p>
+    </div>
+  </div>
+</body>
+</html>
